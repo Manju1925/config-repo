@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: microservices-common
+
+server:
+  port: 0  # If service-specific port not set, assigns random port
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+    register-with-eureka: true
+    fetch-registry: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
